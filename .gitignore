@@ -120,3 +120,6 @@ CLAUDE.md
 # Scooter key material pulled off the device; private, never commit
 backups/
 local/mfg-keys/
+
+# Stock APK sets pulled or received, one folder per gen<G>-moveos<M>-<date>; the binaries stay local
+research/*/diagnostics_server
